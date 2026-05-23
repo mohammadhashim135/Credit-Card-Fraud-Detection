@@ -6,3 +6,4 @@ model/*.pkl
 .streamlit/
 .env
 model/*.pkl
+data/creditcard.csv
